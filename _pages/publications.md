@@ -11,9 +11,11 @@ author_profile: true
 <style>
   .archive h1:not(.page__title) { font-size: 1.2em; }
 </style>
+
 <style>
   .archive li, .archive p { font-size: 0.85em; }
 </style>
+
 {% include base_path %}
 
 <b>Conference Abstracts</b>
