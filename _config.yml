@@ -21,7 +21,7 @@ repository               : "anacesb.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "photo_ana.JPG"
+  avatar           : "photo_ana.jpg"
   name             : "Ana C. Saavedra Bazan"
   pronouns         : # example: "she/her"  
   bio              : "PhD Candidate, Biomedical Engineering & Scientific Computing, University of Michigan"
