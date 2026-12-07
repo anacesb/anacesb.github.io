@@ -5,6 +5,12 @@ permalink: /teaching/
 author_profile: true
 ---
 {% include base_path %}
+<style>
+  .archive h1:not(.page__title) { font-size: 1.2em; }
+</style>
+<style>
+  .archive li, .archive p { font-size: 0.85em; }
+</style>
 
 <b>At University of Michigan</b>
 ======
